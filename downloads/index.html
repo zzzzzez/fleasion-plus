@@ -230,10 +230,10 @@ document.addEventListener("pointerover",function(e){cr.classList.toggle("big",!!
 document.addEventListener("pointerdown",function(){cr.classList.add("dn")});document.addEventListener("pointerup",function(){cr.classList.remove("dn")});
 }
 
-/* animations */
+/* aniamtions */
 function splitH(){var h=document.querySelector("h1");h.innerHTML=h.textContent.split(" ").map(function(w,k){var s=document.createElement("span");s.className="w";s.style.animationDelay=(k*.09)+"s";s.textContent=w;return s.outerHTML}).join(" ")}splitH();
 var stw=document.createElement("div");stw.className="stars";stw.setAttribute("aria-hidden","true");for(i=0;i<34;i++){var q=document.createElement("i");q.style.left=Math.random()*100+"%";q.style.top=Math.random()*100+"%";q.style.animationDelay=Math.random()*3+"s";q.style.animationDuration=2+Math.random()*3+"s";stw.appendChild(q)}document.body.appendChild(stw);
-var hero=document.querySelector(".hero");[[8,22,24],[88,18,20],[14,66,18],[82,62,26],[50,6,16]].forEach(function(p,k){var f=document.createElement("span");f.className="flk";f.textContent="❄";f.style.left=p[0]+"%";f.style.top=p[1]+"%";f.style.fontSize=p[2]+"px";f.style.animationDelay=k*1.2+"s";hero.appendChild(f)});
+
 if(!reduce){setInterval(function(){if(root.getAttribute("data-theme")==="light"||document.hidden)return;var s=document.createElement("div");s.className="ss";s.style.left=Math.random()*60+"%";s.style.top=Math.random()*35+"%";document.body.appendChild(s);setTimeout(function(){s.remove()},1400)},7000);
 if(matchMedia("(pointer:fine)").matches)document.querySelectorAll(".shot").forEach(function(s){s.addEventListener("pointermove",function(e){var r=s.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;s.style.transform="perspective(900px) rotateX("+(-y*4)+"deg) rotateY("+(x*5)+"deg) translateY(-4px)"});s.addEventListener("pointerleave",function(){s.style.transform=""})})}
 
@@ -247,7 +247,7 @@ var pick=sl;if(!pick){pick="en";var nl=navigator.languages&&navigator.languages.
 if(pick!=="en")setLang(pick);else ls.value="en";
 ls.addEventListener("change",function(){setLang(ls.value)});
 
-/* configuration menu */
+/* condiguration menu */
 var ddb=document.getElementById("ddb"),ddp=document.getElementById("ddp");
 function ddSet(o){ddp.hidden=!o;ddb.setAttribute("aria-expanded",String(o))}
 ddb.addEventListener("click",function(e){e.stopPropagation();ddSet(ddp.hidden)});
